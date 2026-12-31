@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Happy New Year 2027 — Countdown & Wish</title>
+  <title>Happy New Year 2027 — Aaizuuu</title>
   <meta name="description" content="A heartfelt Happy New Year 2027 countdown website with twinkling stars, live fireworks, midnight reveal, and a personal message." />
   <style>
     :root {
@@ -900,7 +900,7 @@
     <section class="scene active" id="scene-countdown" aria-label="New Year 2027 Countdown">
       <p class="eyebrow">31 Dec 2026 &nbsp;·&nbsp; Midnight Magic</p>
       <h1 class="countdown-title">Counting Down to 2027</h1>
-      <p class="countdown-sub" id="countdown-for">Meri pyari dost ke liye ek khaas pal ka intezaar</p>
+      <p class="countdown-sub" id="countdown-for">Aaizuuu ke liye ek chhoti si New Year wish</p>
 
       <div class="timer-grid" aria-live="polite">
         <div class="timer-unit">
@@ -946,7 +946,7 @@
       <p class="reveal-eyebrow">Welcome To A Brand New Year</p>
       <h2 class="reveal-title">Happy New Year</h2>
       <div class="reveal-year">2027</div>
-      <p class="reveal-for" id="reveal-for">Meri Pyari Dost</p>
+      <p class="reveal-for" id="reveal-for">Aaizuuu</p>
       <div class="reveal-progress-wrap" aria-hidden="true">
         <div class="reveal-progress-bar" id="reveal-progress-bar"></div>
       </div>
@@ -959,20 +959,19 @@
     <section class="scene" id="scene-message" aria-label="Personal New Year Message">
       <article class="message-card">
         <p class="msg-eyebrow">Happy New Year 2027</p>
-        <h2 class="msg-heading">For You, Always</h2>
-        <p class="recipient-line" id="recipient-display">Meri Pyari Dost</p>
+        <h2 class="msg-heading">Best Wishes</h2>
+        <p class="recipient-line" id="recipient-display">Aaizuuu</p>
 
-        <div class="ornament" aria-hidden="true"><span>&#10084;</span></div>
+        <div class="ornament" aria-hidden="true"><span>&#10022;</span></div>
 
         <div class="mood-tabs" role="tablist" aria-label="Message style" id="mood-tabs">
-          <button type="button" role="tab" class="mood-tab active" data-mood="sweet" aria-selected="true">Pyari si</button>
+          <button type="button" role="tab" class="mood-tab active" data-mood="sweet" aria-selected="true">Sweet</button>
           <button type="button" role="tab" class="mood-tab" data-mood="heartfelt" aria-selected="false">Dil se</button>
-          <button type="button" role="tab" class="mood-tab" data-mood="shayari" aria-selected="false">Shayari</button>
           <button type="button" role="tab" class="mood-tab" data-mood="fun" aria-selected="false">Fun</button>
         </div>
 
         <p class="wish-message" id="wish-message"></p>
-        <p class="signature" id="signature-display">— Hamesha tumhara dost &#10084;</p>
+        <p class="signature" id="signature-display">— Best wishes, tumhara dost</p>
 
         <div class="btn-row">
           <button type="button" class="btn btn-primary" id="btn-finale">
@@ -1024,7 +1023,7 @@
       </div>
       <div class="field">
         <label for="input-to">Dost ka Naam (To)</label>
-        <input type="text" id="input-to" maxlength="40" placeholder="e.g. Ayesha" />
+        <input type="text" id="input-to" maxlength="40" placeholder="e.g. Aaizuuu" />
       </div>
       <div class="field">
         <label for="input-from">Tumhara Naam (From)</label>
@@ -1066,15 +1065,14 @@
       "use strict";
 
       const DEFAULT_MESSAGES = {
-        sweet: "Naya saal hai, magar meri dua wohi purani hai—tum hamesha khush raho, muskurati raho, aur tumhari har wish poori ho.\nThank you mere 2026 ko itna khoobsurat aur special banane ke liye!",
-        heartfelt: "2026 mein jo bhi acha hua, usmein sabse pyari yaadein tumhare saath hain.\nDua hai ke 2027 tumhare liye sukoon, sehat, dher saari khushiyan aur kamyabiyan lekar aaye.\nAlways grateful to have you in my life.",
-        shayari: "Naya saal aaye, khushiyon ki bahaar laaye,\nTumhare chehre par hamesha muskaan sajaaye.\nHar din ho khoobsurat, har khwaab poora ho,\nMeri pyari dost, tumhara 2027 sabse sunehra ho.",
-        fun: "Happy New Year 2027! Is saal bhi tumhe mujhe bardaasht karna padega, toh taiyaari shuru kar lo.\nMazak se hatke, dua hai ke yeh saal tumhare liye kamaal ho aur hamari dosti aise hi pakki rahe."
+        sweet: "Happy New Year 2027, Aaizuuu! Naye saal ki is shuruat par meri yahi dua hai ke tum hamesha khush raho, sehatmand raho, aur tumhe zindagi mein har woh kamyabi mile jiski tum haqdar ho.\nShukriya 2026 mein itni achi dosti aur khoobsurat yaadon ke liye.",
+        heartfelt: "2026 ka sabse acha hissa woh waqt aur baatein thin jo hamari dosti mein guzri.\nDua hai ke 2027 tumhare liye sukoon, nayi umeedein, aur dher saari khushiyan lekar aaye.\nAllah tumhe hamesha apne hifz-o-amaan mein rakhe aur muskurata rakhe.",
+        fun: "Happy New Year 2027, Aaizuuu! Naya saal aa gaya hai, umeed hai is saal bhi hamari achi dosti aur hansi-mazaak aise hi barkarar rahenge.\nAllah kare tumhara 2027 khushiyon, achhe lamhon aur kamyabiyon se bhara rahe."
       };
 
       const state = {
-        to: "Meri Pyari Dost",
-        from: "Hamesha tumhara dost",
+        to: "Aaizuuu",
+        from: "Best wishes, tumhara dost",
         mood: "sweet",
         customMsg: "",
         theme: "gold",
@@ -1172,13 +1170,12 @@
         document.body.dataset.theme = state.theme;
         recipientDisplay.textContent = state.to;
         revealFor.textContent = state.to;
-        countdownFor.textContent = state.to === "Meri Pyari Dost"
-          ? "Meri pyari dost ke liye ek khaas pal ka intezaar"
-          : `${state.to} ke liye ek khaas pal ka intezaar`;
+        countdownFor.textContent = `${state.to} ke liye ek chhoti si New Year wish`;
         const sigText = state.from.startsWith("—") ? state.from : `— ${state.from}`;
-        signatureDisplay.textContent = sigText.includes("❤") ? sigText : `${sigText} ❤`;
+        signatureDisplay.textContent = sigText;
 
-        const nextText = state.customMsg || DEFAULT_MESSAGES[state.mood];
+        const baseMsg = DEFAULT_MESSAGES[state.mood] || DEFAULT_MESSAGES.sweet;
+        const nextText = state.customMsg || baseMsg.replaceAll("Aaizuuu", state.to);
         if (animateMessage) {
           wishMessage.classList.add("fading");
           setTimeout(() => {
@@ -1945,11 +1942,11 @@
 
       document.getElementById("btn-release-lantern").addEventListener("click", () => {
         const text = lanternInput.value.trim();
-        lanterns.push(new Lantern(text || "Khushiyan hamesha rahein ❤"));
+        lanterns.push(new Lantern(text || "Khushiyan aur kamyabi hamesha rahein ✨"));
         lanternInput.value = "";
         closeModal("lantern-modal");
         showToast("Tumhari wish aasmaan mein chali gayi ✨");
-        setTimeout(() => rockets.push(new Rocket(width * 0.5, height * 0.22, "heart")), 550);
+        setTimeout(() => rockets.push(new Rocket(width * 0.5, height * 0.22, "willow")), 550);
       });
 
       btnCustomize.addEventListener("click", () => {
@@ -1967,8 +1964,8 @@
       });
 
       document.getElementById("btn-save-custom").addEventListener("click", () => {
-        state.to = inputTo.value.trim() || "Meri Pyari Dost";
-        state.from = inputFrom.value.trim() || "Hamesha tumhara dost";
+        state.to = inputTo.value.trim() || "Aaizuuu";
+        state.from = inputFrom.value.trim() || "Best wishes, tumhara dost";
         state.customMsg = inputMsg.value.trim();
         applyUI(true);
         closeModal("customize-modal");
@@ -1994,15 +1991,16 @@
       }
 
       document.getElementById("btn-copy-msg").addEventListener("click", () => {
-        const msg = state.customMsg || DEFAULT_MESSAGES[state.mood];
+        const baseMsg = DEFAULT_MESSAGES[state.mood] || DEFAULT_MESSAGES.sweet;
+        const msg = state.customMsg || baseMsg.replaceAll("Aaizuuu", state.to);
         const formatted = `Happy New Year 2027, ${state.to}!\n\n${msg}\n\n— ${state.from}`;
         copyText(formatted, "Message copied! WhatsApp pe paste kar lo");
       });
 
       document.getElementById("btn-copy-link").addEventListener("click", () => {
         const params = new URLSearchParams();
-        if (state.to && state.to !== "Meri Pyari Dost") params.set("to", state.to);
-        if (state.from && state.from !== "Hamesha tumhara dost") params.set("from", state.from);
+        if (state.to && state.to !== "Aaizuuu") params.set("to", state.to);
+        if (state.from && state.from !== "Best wishes, tumhara dost") params.set("from", state.from);
         if (state.customMsg) params.set("msg", state.customMsg);
         else params.set("mood", state.mood);
         if (state.theme !== "gold") params.set("theme", state.theme);
